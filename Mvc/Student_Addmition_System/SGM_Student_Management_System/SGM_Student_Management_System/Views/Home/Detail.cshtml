@@ -1,0 +1,42 @@
+﻿@model SGM_Student_Management_System.Student
+
+@{
+    ViewBag.Title = "Detail";
+}
+
+<h2>Detail</h2>
+
+<div>
+    <h4>Student</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.SName)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SName)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.SFees)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SFees)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.SCity)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SCity)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.SId }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
